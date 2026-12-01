@@ -27,4 +27,4 @@
 
 1.  Склонируйте репозиторий в папку с расширениями GNOME:
     ```bash
-    git clone https://github.com/ТВОЙ_НИК/gnomericks.git ~/.local/share/gnome-shell/extensions/gnomericks@local
+    git clone https://github.com/YOUR_NAME/gnomericks.git ~/.local/share/gnome-shell/extensions/gnomericks@local
