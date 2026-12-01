@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.gnomericks" path="/org/gnome/shell/extensions/gnomericks/">
+    <key name="max-icon-size" type="i">
+      <default>48</default>
+      <range min="24" max="96"/>
+      <summary>Maximum Dock Icon Size</summary>
+      <description>Maximum size of dock icons in pixels before smooth downscaling begins.</description>
+    </key>
+    <key name="shelf-theme" type="s">
+      <default>'auto'</default>
+      <summary>Shelf Theme</summary>
+      <description>Color style of the 3D dock shelf: auto, light, or dark.</description>
+    </key>
+    <key name="panel-size" type="s">
+      <default>'default'</default>
+      <summary>Top Panel Size</summary>
+      <description>Height preset for the top bar: default or compact.</description>
+    </key>
+    <key name="disable-workspaces-in-app-grid" type="b">
+      <default>false</default>
+      <summary>Disable Workspaces in App Grid</summary>
+      <description>Hide workspace thumbnails in the application grid.</description>
+    </key>
+    <key name="enable-window-buttons" type="b">
+      <default>false</default>
+      <summary>Enable Window Buttons</summary>
+      <description>Use OS X window control buttons.</description>
+    </key>
+    <key name="enable-shell-theme" type="b">
+      <default>false</default>
+      <summary>Enable Shell Theme</summary>
+      <description>Apply OS X Mavericks theme to GNOME Shell.</description>
+    </key>
+    <key name="shell-theme-variant" type="s">
+      <default>'auto'</default>
+      <summary>Shell Theme Variant</summary>
+      <description>Color scheme for the OS X Shell theme: auto, light, or dark.</description>
+    </key>
+    <key name="panel-appearance" type="s">
+      <default>'solid'</default>
+      <summary>Menu Bar Appearance</summary>
+      <description>Top bar style: solid, acrylic, or transparent.</description>
+    </key>
+    <key name="enable-app-theme" type="b">
+      <default>true</default>
+      <summary>Enable Mavericks App Theme</summary>
+      <description>Apply OS X Mavericks styling to GTK3 and GTK4/libadwaita applications.</description>
+    </key>
+    <key name="enable-dock-theme" type="b">
+      <default>true</default>
+      <summary>Enable Mavericks Dock</summary>
+      <description>Apply 3D glass shelf, icon reflections, and classic tooltips to Dash to Dock.</description>
+    </key>
+    <key name="auto-theme-schedule" type="b">
+      <default>false</default>
+      <summary>Scheduled Dark Mode</summary>
+      <description>Automatically switch between Light and Dark theme at scheduled times.</description>
+    </key>
+    <key name="auto-theme-light-time" type="s">
+      <default>'07:00'</default>
+      <summary>Light Theme Time</summary>
+      <description>Time of day (HH:MM) to switch to Light theme.</description>
+    </key>
+    <key name="auto-theme-dark-time" type="s">
+      <default>'20:00'</default>
+      <summary>Dark Theme Time</summary>
+      <description>Time of day (HH:MM) to switch to Dark theme.</description>
+    </key>
+    <key name="auto-theme-notify" type="b">
+      <default>true</default>
+      <summary>Notify on Scheduled Theme Switch</summary>
+      <description>Show a notification when the theme switches automatically.</description>
+    </key>
+    <key name="hide-panel-in-app-grid" type="b">
+      <default>false</default>
+      <summary>Hide Top Bar in App Grid</summary>
+      <description>Smoothly hide the top menu bar when the application grid (Launchpad) is open.</description>
+    </key>
+    <key name="overview-background" type="s">
+      <default>'default'</default>
+      <summary>Overview Background</summary>
+      <description>Background style in Overview and App Grid: default gray or blurred wallpaper.</description>
+    </key>
+    <key name="enable-system-prefs" type="b">
+      <default>true</default>
+      <summary>OS X System Preferences Layout</summary>
+      <description>Replace the Settings app launcher with the OS X Mavericks System Preferences grid.</description>
+    </key>
+  </schema>
+</schemalist>

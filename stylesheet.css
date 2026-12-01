@@ -1,0 +1,191 @@
+#dashtodockContainer.mavericks-dock-active.bottom,
+#dashtodockContainer.mavericks-dock-active.bottom #dash,
+#dashtodockContainer.mavericks-dock-active.bottom.shrink #dash {
+    margin-bottom: 0px !important;
+    padding-bottom: 0px !important;
+    translation-y: 12px;
+}
+
+#dashtodockContainer.mavericks-dock-active.bottom #dash .dash-background,
+#dashtodockContainer.mavericks-dock-active.bottom.shrink #dash .dash-background {
+    background-color: transparent !important;
+    background-gradient-direction: none !important;
+    background-image: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0px !important;
+    margin-bottom: 0px !important;
+}
+
+#dashtodockContainer.mavericks-dock-active.bottom #dash #dashtodockDashContainer,
+#dashtodockContainer.mavericks-dock-active.bottom.shrink #dash #dashtodockDashContainer {
+    padding-left: 44px !important;
+    padding-right: 36px !important;
+    padding-bottom: 0px !important;
+    margin-bottom: 0px !important;
+}
+
+/* Перебиваем родные отступы .dash-item-container и .overview-tile для обоих режимов (.bottom и .bottom.shrink) */
+#dashtodockContainer.mavericks-dock-active.bottom #dash #dashtodockBoxContainer,
+#dashtodockContainer.mavericks-dock-active.bottom.shrink #dash #dashtodockBoxContainer,
+#dashtodockContainer.mavericks-dock-active.bottom #dash #dashtodockBoxContainer > *,
+#dashtodockContainer.mavericks-dock-active.bottom.shrink #dash #dashtodockBoxContainer > * {
+    spacing: 0px !important;
+}
+
+#dashtodockContainer.mavericks-dock-active.bottom #dash .dash-item-container,
+#dashtodockContainer.mavericks-dock-active.bottom.shrink #dash .dash-item-container {
+    margin: 0px !important;
+    padding: 0px !important;
+}
+
+#dashtodockContainer.mavericks-dock-active.bottom #dash .dash-item-container .app-well-app,
+#dashtodockContainer.mavericks-dock-active.bottom #dash .dash-item-container .overview-tile,
+#dashtodockContainer.mavericks-dock-active.bottom.shrink #dash .dash-item-container .app-well-app,
+#dashtodockContainer.mavericks-dock-active.bottom.shrink #dash .dash-item-container .overview-tile {
+    margin: 0px !important;
+    padding-top: 8px !important;
+    padding-bottom: 9px !important;
+    padding-left: 0px !important;
+    padding-right: 0px !important;
+    border-left: none !important;
+    border-right: none !important;
+    min-width: 0px !important;
+}
+
+#dashtodockContainer.mavericks-dock-active.bottom #dash .dash-item-container .overview-icon,
+#dashtodockContainer.mavericks-dock-active.bottom #dash .dash-item-container .overview-tile:hover .overview-icon,
+#dashtodockContainer.mavericks-dock-active.bottom.shrink #dash .dash-item-container .overview-icon,
+#dashtodockContainer.mavericks-dock-active.bottom.shrink #dash .dash-item-container .overview-tile:hover .overview-icon {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    padding-top: 0px !important;
+    padding-bottom: 6px !important;
+    padding-left: 0px !important;
+    padding-right: 0px !important;
+    margin: 0px !important;
+}
+
+#dashtodockContainer.mavericks-dock-active #dash .dash-separator {
+    background-color: transparent !important;
+    width: 12px !important;
+    margin: 0px 2px !important;
+    translation-y: 3px;
+}
+
+#dashtodockContainer.mavericks-dock-active.bottom #dash .dash-item-container .overview-tile .app-grid-running-dot,
+#dashtodockContainer.mavericks-dock-active.bottom.shrink #dash .dash-item-container .overview-tile .app-grid-running-dot {
+    opacity: 1 !important;
+    background-color: #ffffff !important;
+    box-shadow: 0 0 7px 3px rgba(100, 190, 255, 1) !important;
+    width: 7px !important;
+    height: 3px !important;
+    border-radius: 3px !important;
+    margin-bottom: 0px !important;
+}
+
+.dash-label,
+.dash-label.bottom,
+.dash-label.bottom.shrink {
+    -x-offset: 2px !important;
+}
+
+/* Аппаратная контактная тень под каждой иконкой (GPU shader GNOME Shell) */
+#dashtodockContainer.mavericks-dock-active #dash .dash-item-container .overview-icon StIcon {
+    icon-shadow: 0px 3px 4px rgba(0, 0, 0, 0.18) !important;
+}
+
+/* Top Bar Size Presets (Default 28px и Compact 25px) */
+#panelBox,
+#panel,
+#panel:overview,
+#panel.unlock-screen,
+#panel.login-screen,
+#panel.lock-screen {
+    height: 26px !important;
+    font-size: 11.5pt !important;
+    font-weight: bold !important;
+}
+
+#panel .panel-button,
+#panel .panel-button.clock-display {
+    height: 25px !important;
+    max-height: 25px !important;
+    -natural-hpadding: 8px !important;
+    -minimum-hpadding: 6px !important;
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+    font-weight: bold !important;
+}
+
+#panel .system-status-icon,
+#panel .panel-button StIcon {
+    icon-size: 18px !important;
+}
+
+#panel .panel-button StLabel {
+    margin-top: 3px !important;
+}
+
+#panel.mavericks-panel-compact .panel-button StLabel {
+    margin-top: 2px !important;
+}
+
+#panel .power-status StLabel {
+    padding-left: 2px !important;
+    padding-right: 0px !important;
+}
+
+#panelBox.mavericks-panel-compact,
+#panel.mavericks-panel-compact,
+#panel.mavericks-panel-compact:overview,
+#panel.mavericks-panel-compact.unlock-screen,
+#panel.mavericks-panel-compact.login-screen,
+#panel.mavericks-panel-compact.lock-screen {
+    height: 23px !important;
+    font-size: 10.5pt !important;
+    font-weight: bold !important;
+}
+
+#panel.mavericks-panel-compact .panel-button,
+#panel.mavericks-panel-compact .panel-button.clock-display {
+    height: 22px !important;
+    max-height: 22px !important;
+    -natural-hpadding: 6px !important;
+    -minimum-hpadding: 4px !important;
+    padding-top: 0px !important;
+    padding-bottom: 0px !important;
+    font-weight: bold !important;
+}
+
+#panel.mavericks-panel-compact .system-status-icon,
+#panel.mavericks-panel-compact .panel-button StIcon {
+    icon-size: 16px !important;
+}
+
+/* Скрытие ленты рабочих столов в режиме App Grid */
+.gnomericks-no-appgrid-ws .workspace-thumbnails {
+    height: 0px !important;
+    min-height: 0px !important;
+    max-height: 0px !important;
+    margin: 0px !important;
+    padding: 0px !important;
+    spacing: 0px !important;
+    opacity: 0 !important;
+}
+
+
+#panel #appMenu {
+    max-width: none !important;
+}
+
+/* Крупный акцентный шрифт для раскладки клавиатуры (вровень с системными иконками) */
+#panel .gnomericks-kbd-indicator StLabel {
+    font-size: 14pt !important;
+    font-weight: 800 !important;
+}
+
+#panel.mavericks-panel-compact .gnomericks-kbd-indicator StLabel {
+    font-size: 12.5pt !important;
+    font-weight: 800 !important;
+}

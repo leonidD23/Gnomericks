@@ -1,0 +1,29 @@
+# Временные файлы и бэкапы
+*.bak
+*.tmp
+*~
+*.log
+
+# Скомпилированные бинарники и кэш
+*.o
+*.pyc
+__pycache__/
+schemas/gschemas.compiled
+
+# Сборки и архивы
+*.zip
+dist/
+build/
+
+# Файлы IDE и редакторов
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Файлы, специфичные для ОС
+.DS_Store
+Thumbs.db
+
+# Локальные конфиги
+.env

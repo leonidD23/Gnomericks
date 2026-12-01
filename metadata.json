@@ -1,0 +1,8 @@
+{
+  "uuid": "gnomericks@local",
+  "name": "Gnomericks",
+  "description": "A collection of classic OS X style tweaks and visual enhancements for GNOME",
+  "settings-schema": "org.gnome.shell.extensions.gnomericks",
+  "shell-version": ["45", "46", "47", "48"],
+  "version": 1
+}

@@ -1,0 +1,2139 @@
+{
+  "gcc_mtime": 1755527770,
+  "so_mtime": 1795971264,
+  "deps_ok": true,
+  "added_panels": [],
+  "synced_at": 1795971264,
+  "panels": [
+    "applications",
+    "background",
+    "bluetooth",
+    "color",
+    "display",
+    "keyboard",
+    "mouse",
+    "multitasking",
+    "network",
+    "wifi",
+    "notifications",
+    "online-accounts",
+    "power",
+    "printers",
+    "privacy",
+    "search",
+    "sharing",
+    "sound",
+    "system",
+    "universal-access",
+    "wacom",
+    "wellbeing",
+    "wwan"
+  ],
+  "ui_map": {
+    "keyboard": [
+      {
+        "ui": "cc-keyboard-panel.ui",
+        "groups": [
+          {
+            "title": "Input Sources",
+            "rows": []
+          },
+          {
+            "title": "Input Source Switching",
+            "rows": [
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "Use the _same source for all windows",
+                "subtitle": ""
+              },
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "Switch input sources _individually for each window",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Special Character Entry",
+            "rows": []
+          },
+          {
+            "title": "Keyboard Shortcuts",
+            "rows": []
+          }
+        ]
+      }
+    ],
+    "applications": [
+      {
+        "ui": "cc-applications-panel.ui",
+        "groups": [
+          {
+            "title": "Removable Media",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "autorun_never_row",
+                "title": "Med_ia Autostart",
+                "subtitle": "Start apps or prompt when media is connected"
+              }
+            ]
+          },
+          {
+            "title": "Permissions",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "search_row",
+                "title": "_Search",
+                "subtitle": "Receive system searches and send results"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "notifications_row",
+                "title": "_Notifications",
+                "subtitle": "Show system notifications"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "background_row",
+                "title": "_Run in Background",
+                "subtitle": "Allow activity when the app is closed"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "screenshots_row",
+                "title": "Scr_eenshots",
+                "subtitle": "Take pictures of the screen at any time"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "wallpaper_row",
+                "title": "Change _Wallpaper",
+                "subtitle": "Change the desktop wallpaper"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "sounds_row",
+                "title": "So_unds",
+                "subtitle": "Reproduce sounds"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "shortcuts_row",
+                "title": "_Inhibit Shortcuts",
+                "subtitle": "Block standard keyboard shortcuts"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "camera_row",
+                "title": "C_amera",
+                "subtitle": "Take pictures with the camera"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "microphone_row",
+                "title": "_Microphone",
+                "subtitle": "Record audio with the microphone"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "location_row",
+                "title": "_Location Services",
+                "subtitle": "Access device location data"
+              }
+            ]
+          },
+          {
+            "title": "General",
+            "rows": []
+          },
+          {
+            "title": "File Types",
+            "rows": []
+          },
+          {
+            "title": "Link Types",
+            "rows": []
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "storage_page_app_row",
+                "title": "App",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "storage_page_data_row",
+                "title": "Data",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "storage_page_cache_row",
+                "title": "Cache",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "storage_page_total_row",
+                "title": "Total",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-removable-media-settings.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "",
+                "title": "_Type",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "other_action_row",
+                "title": "_Action",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "background": [
+      {
+        "ui": "cc-background-panel.ui",
+        "groups": [
+          {
+            "title": "Style",
+            "rows": []
+          },
+          {
+            "title": "Accent Color",
+            "rows": []
+          },
+          {
+            "title": "Background",
+            "rows": []
+          }
+        ]
+      }
+    ],
+    "display": [
+      {
+        "ui": "cc-display-panel.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "config_type_switcher_row",
+                "title": "Multiple Displays",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwComboRow",
+                "id": "primary_display_row",
+                "title": "_Primary Display",
+                "subtitle": "Contains top bar and Activities"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-night-light-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "night_light_toggle_row",
+                "title": "_Night Light",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwComboRow",
+                "id": "schedule_type_row",
+                "title": "_Schedule",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "",
+                "title": "_Times",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "mouse": [
+      {
+        "ui": "cc-mouse-panel.ui",
+        "groups": [
+          {
+            "title": "General",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "primary_button_row",
+                "title": "Primary Button",
+                "subtitle": "Order of physical buttons on mice and touchpads"
+              }
+            ]
+          },
+          {
+            "title": "Mouse",
+            "rows": [
+              {
+                "kind": "scale",
+                "id": "mouse_row",
+                "title": "Po_inter Speed",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "mouse_accel_profile",
+                "title": "Mouse _Acceleration",
+                "subtitle": "Recommended for most users and applications"
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "touchpad_toggle_row",
+                "title": "T_ouchpad",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "General",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "touchpad_typing_row",
+                "title": "_Disable Touchpad While Typing",
+                "subtitle": ""
+              },
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "Po_inter Speed",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Clicking",
+            "rows": []
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "CcIllustratedRow",
+                "id": "tap_to_click_row",
+                "title": "T_ap to Click",
+                "subtitle": "Quickly touch the touchpad to click"
+              }
+            ]
+          },
+          {
+            "title": "Scrolling",
+            "rows": []
+          }
+        ]
+      }
+    ],
+    "multitasking": [
+      {
+        "ui": "cc-multitasking-panel.ui",
+        "groups": [
+          {
+            "title": "General",
+            "rows": [
+              {
+                "kind": "CcIllustratedRow",
+                "id": "hot_corner_row",
+                "title": "_Hot Corner",
+                "subtitle": "Touch the top-left corner to open the Activities Overview"
+              },
+              {
+                "kind": "CcIllustratedRow",
+                "id": "active_screen_edges_row",
+                "title": "_Active Screen Edges",
+                "subtitle": "Drag windows against the top, left, and right screen edges to resize them"
+              }
+            ]
+          },
+          {
+            "title": "Workspaces",
+            "rows": [
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "_Dynamic Workspaces",
+                "subtitle": "Automatically removes empty workspaces"
+              },
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "_Fixed Number of Workspaces",
+                "subtitle": "Specify a number of permanent workspaces"
+              },
+              {
+                "kind": "AdwSpinRow",
+                "id": "number_of_workspaces_spin_row",
+                "title": "_Number of Workspaces",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Multi-Monitor",
+            "rows": [
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "Workspaces on _primary display only",
+                "subtitle": ""
+              },
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "Workspaces on all d_isplays",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "App Switching",
+            "rows": [
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "Include apps from all _workspaces",
+                "subtitle": ""
+              },
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "Include apps from the _current workspace only",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notifications": [
+      {
+        "ui": "cc-app-notifications-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "notifications_row",
+                "title": "_Notifications",
+                "subtitle": "Show in notifications list"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "sound_alerts_row",
+                "title": "_Sound",
+                "subtitle": "Allow notification sounds from app"
+              }
+            ]
+          },
+          {
+            "title": "Banners",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "notification_banners_row",
+                "title": "Show _Banners",
+                "subtitle": "Show notifications above apps"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "notification_banners_content_row",
+                "title": "Show _Content",
+                "subtitle": "Include message details in notification banners"
+              }
+            ]
+          },
+          {
+            "title": "Lock Screen",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "lock_screen_notifications_row",
+                "title": "Show B_anners",
+                "subtitle": "Show notifications on lock screen"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "lock_screen_content_row",
+                "title": "Show C_ontent",
+                "subtitle": "Include message details on lock screen"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-notifications-panel.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "dnd_row",
+                "title": "_Do Not Disturb",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "lock_screen_row",
+                "title": "_Lock Screen Notifications",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "App Notifications",
+            "rows": []
+          }
+        ]
+      }
+    ],
+    "online-accounts": [
+      {
+        "ui": "cc-online-accounts-panel.ui",
+        "groups": [
+          {
+            "title": "Your Accounts",
+            "rows": []
+          },
+          {
+            "title": "Connect an Account",
+            "rows": []
+          }
+        ]
+      }
+    ],
+    "power": [
+      {
+        "ui": "cc-power-panel.ui",
+        "groups": [
+          {
+            "title": "Battery Charging",
+            "rows": [
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "_Maximize Charge",
+                "subtitle": "Uses all battery capacity. Degrades batteries more quickly."
+              },
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "Preserve Battery _Health",
+                "subtitle": "Increases battery longevity by maintaining lower charge levels"
+              }
+            ]
+          },
+          {
+            "title": "Connected Devices",
+            "rows": []
+          },
+          {
+            "title": "Power Mode",
+            "rows": []
+          },
+          {
+            "title": "General",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "battery_percentage_row",
+                "title": "_Show Battery Percentage",
+                "subtitle": "Show exact charge level in the top bar"
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "als_row",
+                "title": "A_utomatic Screen Brightness",
+                "subtitle": "Adjust screen brightness to the surrounding light"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "dim_screen_row",
+                "title": "_Dim Screen",
+                "subtitle": "Reduce screen brightness when the device is inactive"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "power_saver_low_battery_row",
+                "title": "Automatic Power _Saver",
+                "subtitle": "Turn on power saver mode when battery power is low"
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "blank_screen_switch_row",
+                "title": "Automatic Screen _Blank",
+                "subtitle": "Turn the screen off after a period of inactivity"
+              }
+            ]
+          },
+          {
+            "title": "Automatic Suspend",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "suspend_on_battery_switch_row",
+                "title": "On Ba_ttery Power",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "suspend_on_ac_switch_row",
+                "title": "Whe_n Plugged In",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "printers": [
+      {
+        "ui": "pp-details-dialog.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "printer_address_row",
+                "title": "_Address",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "printer_model_label",
+                "title": "Driver",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "privacy": [
+      {
+        "ui": "cc-bolt-device-dialog.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "status_row",
+                "title": "Status",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "uuid_row",
+                "title": "UUID",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "time_row",
+                "title": "Timestamp",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Depends on other devices",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-bolt-page.ui",
+        "groups": [
+          {
+            "title": "Direct Access",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "direct_access_row",
+                "title": "Allow direct access to devices such as docks and external GPUs",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Devices",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-camera-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "camera_row",
+                "title": "_Camera Access",
+                "subtitle": "Allow permitted apps to use cameras"
+              }
+            ]
+          },
+          {
+            "title": "Permitted Apps",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-privacy-panel.ui",
+        "groups": [
+          {
+            "title": "System",
+            "rows": []
+          },
+          {
+            "title": "Devices",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-diagnostics-page.ui",
+        "groups": [
+          {
+            "title": "Problem Reporting",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "abrt_row",
+                "title": "_Automatic Problem Reporting",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-firmware-security-page.ui",
+        "groups": [
+          {
+            "title": "Security Events",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-location-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "location_row",
+                "title": "_Automatic Device Location",
+                "subtitle": "Use sources like GPS and cellular to determine device location"
+              }
+            ]
+          },
+          {
+            "title": "Permitted Apps",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-screen-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "automatic_screen_lock_row",
+                "title": "Automatic Screen _Lock",
+                "subtitle": "Locks the screen after it blanks"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "show_notifications_row",
+                "title": "Lock Screen _Notifications",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "usb_protection_row",
+                "title": "Forbid New _USB Devices",
+                "subtitle": "Prevent new USB devices from interacting with the system when the screen is locked"
+              }
+            ]
+          },
+          {
+            "title": "Screen Privacy",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "privacy_screen_row",
+                "title": "Restrict Viewing _Angle",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-usage-page.ui",
+        "groups": [
+          {
+            "title": "File History",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "recently_used_row",
+                "title": "File H_istory",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Trash &amp; Temporary Files",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "purge_trash_row",
+                "title": "Automatically Empty _Trash",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "purge_temp_row",
+                "title": "Automatically Delete Temporary _Files",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "search": [
+      {
+        "ui": "cc-search-locations-page.ui",
+        "groups": [
+          {
+            "title": "Default Locations",
+            "rows": []
+          },
+          {
+            "title": "Bookmarked Locations",
+            "rows": []
+          },
+          {
+            "title": "Custom Locations",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-search-panel.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "app_search_row",
+                "title": "_App Search",
+                "subtitle": "Include app-provided search results"
+              }
+            ]
+          },
+          {
+            "title": "Search Results",
+            "rows": []
+          }
+        ]
+      }
+    ],
+    "sharing": [
+      {
+        "ui": "cc-sharing-panel.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "personal_file_sharing_enable_row",
+                "title": "_File Sharing",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "personal_file_sharing_address_row",
+                "title": "File Sharing _Address",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Security",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "",
+                "title": "_Require Password",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "media_sharing_enable_row",
+                "title": "_Media Sharing",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Folders",
+            "rows": []
+          }
+        ]
+      }
+    ],
+    "sound": [
+      {
+        "ui": "cc-alert-chooser-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "None",
+                "subtitle": ""
+              },
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "Click",
+                "subtitle": ""
+              },
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "String",
+                "subtitle": ""
+              },
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "Swing",
+                "subtitle": ""
+              },
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "Hum",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-sound-panel.ui",
+        "groups": [
+          {
+            "title": "Output",
+            "rows": []
+          },
+          {
+            "title": "Output",
+            "rows": []
+          },
+          {
+            "title": "Input",
+            "rows": []
+          },
+          {
+            "title": "Input",
+            "rows": []
+          },
+          {
+            "title": "Sounds",
+            "rows": []
+          }
+        ]
+      }
+    ],
+    "system": [
+      {
+        "ui": "cc-about-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "os_name_row",
+                "title": "Operating System",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "hardware_model_row",
+                "title": "Hardware Model",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "processor_row",
+                "title": "Processor",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "memory_row",
+                "title": "Memory",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "disk_row",
+                "title": "Disk Capacity",
+                "subtitle": "Calculating…"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-system-panel.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "",
+                "title": "S_oftware Updates",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-datetime-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSpinRow",
+                "id": "year_spin_row",
+                "title": "_Year",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "month_row",
+                "title": "_Month",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSpinRow",
+                "id": "day_spin_row",
+                "title": "_Day",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "auto_datetime_row",
+                "title": "Automatic _Date &amp; Time",
+                "subtitle": "Requires internet access"
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "auto_timezone_row",
+                "title": "Automatic Time _Zone",
+                "subtitle": "Requires location services enabled and internet access"
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "",
+                "title": "Time _Format",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Clock &amp; Calendar",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "weekday_row",
+                "title": "_Week Day",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "date_row",
+                "title": "D_ate",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "seconds_row",
+                "title": "_Seconds",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "week_numbers_row",
+                "title": "Week _Numbers",
+                "subtitle": "Shown in the dropdown calendar"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-format-chooser.ui",
+        "groups": [
+          {
+            "title": "Common Formats",
+            "rows": []
+          },
+          {
+            "title": "All Formats",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-region-page.ui",
+        "groups": [
+          {
+            "title": "Your Account",
+            "rows": []
+          },
+          {
+            "title": "Login Screen",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-desktop-sharing-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "desktop_sharing_row",
+                "title": "_Desktop Sharing",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "remote_control_row",
+                "title": "Remote _Control",
+                "subtitle": "Allows desktop shares to control the screen"
+              }
+            ]
+          },
+          {
+            "title": "How to Connect",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "hostname_row",
+                "title": "_Hostname",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "port_row",
+                "title": "_Port",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Login Details",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-remote-login-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "remote_login_row",
+                "title": "_Remote Login",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "How to Connect",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "hostname_row",
+                "title": "_Hostname",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "port_row",
+                "title": "_Port",
+                "subtitle": "—"
+              }
+            ]
+          },
+          {
+            "title": "Login Details",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-secure-shell-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "secure_shell_row",
+                "title": "_Secure Shell",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "hostname_row",
+                "title": "SSH Login _Command",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-add-user-dialog.ui",
+        "groups": [
+          {
+            "title": "Account Type",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "",
+                "title": "Ad_ministrator",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "User Details",
+            "rows": []
+          },
+          {
+            "title": "Password",
+            "rows": [
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "User sets password on _first login",
+                "subtitle": ""
+              },
+              {
+                "kind": "radio",
+                "id": "",
+                "title": "Set password n_ow",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-password-dialog.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "radio",
+                "id": "action_login_row",
+                "title": "Allow user to change their password on next login",
+                "subtitle": ""
+              },
+              {
+                "kind": "radio",
+                "id": "action_now_row",
+                "title": "Set a password now",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-user-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "auto_login_row",
+                "title": "A_utomatic Login",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "remove_local_files_choice",
+                "title": "_Delete Files and Settings",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-users-page.ui",
+        "groups": [
+          {
+            "title": "Other Users",
+            "rows": []
+          }
+        ]
+      }
+    ],
+    "universal-access": [
+      {
+        "ui": "cc-ua-hearing-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "overamplification_row",
+                "title": "_Overamplification",
+                "subtitle": "Allow volume to exceed 100%, with reduced sound quality"
+              }
+            ]
+          },
+          {
+            "title": "Visual Alerts",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "visual_alerts_row",
+                "title": "_Visual Alerts",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwComboRow",
+                "id": "flash_type_row",
+                "title": "_Flash Area",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-ua-mouse-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "mouse_keys_row",
+                "title": "_Mouse Keys",
+                "subtitle": "Use numeric keypad to move your mouse pointer"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "locate_pointer_row",
+                "title": "_Locate Pointer",
+                "subtitle": "Reveal pointer location by pressing Left Ctrl"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "focus_windows_on_hover_row",
+                "title": "_Activate Windows on Hover",
+                "subtitle": "Place the pointer over a window to activate it"
+              },
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "_Double-Click Delay",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Click Assist",
+            "rows": [
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "Acceptance Delay",
+                "subtitle": ""
+              },
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "Delay",
+                "subtitle": ""
+              },
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "Motion Threshold",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-ua-panel.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "show_ua_menu_row",
+                "title": "_Always Show Accessibility Menu",
+                "subtitle": "Display the accessibility menu in the top bar"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-ua-seeing-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "screen_reader_row",
+                "title": "Screen _Reader",
+                "subtitle": "The screen reader reads displayed text as you move the focus"
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "high_contrast_row",
+                "title": "_High Contrast",
+                "subtitle": "Increase color contrast of foreground and background interface elements"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "status_shapes_row",
+                "title": "_On/Off Shapes",
+                "subtitle": "Use shapes to indicate state in addition to or instead of color"
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "",
+                "title": "_Animation Effects",
+                "subtitle": "Toggle animation effects throughout the user interface"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "large_text_row",
+                "title": "_Large Text",
+                "subtitle": "Increase the size of all text in the user interface"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "sound_keys_row",
+                "title": "_Sound Keys",
+                "subtitle": "Beep when Num Lock or Caps Lock are turned on or off"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "show_scrollbars_row",
+                "title": "Always Show Scroll_bars",
+                "subtitle": "Make scrollbars always visible"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-ua-typing-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "screen_kb_row",
+                "title": "Screen _Keyboard",
+                "subtitle": "Use the on-screen keyboard to type in input fields"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "shortcuts_by_kb_row",
+                "title": "_Enable by Keyboard",
+                "subtitle": "Turn accessibility features on or off using the keyboard"
+              }
+            ]
+          },
+          {
+            "title": "Text Cursor",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "cursor_blink_row",
+                "title": "_Cursor Blinking",
+                "subtitle": "Change if the cursor blinks in text fields"
+              },
+              {
+                "kind": "scale",
+                "id": "blink_speed_row",
+                "title": "_Blink Speed",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Typing Assist",
+            "rows": [
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "Speed",
+                "subtitle": ""
+              },
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "Delay",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "disable_sticky_keys_row",
+                "title": "Disable if two keys are pressed together",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "beep_sticky_keys_row",
+                "title": "Beep when modifier key is pressed",
+                "subtitle": ""
+              },
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "Acceptance Delay",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "slow_keys_beep_row",
+                "title": "Beep when a key is pressed",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "slow_keys_beep_accept_row",
+                "title": "Beep when a key is accepted",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "slow_keys_beep_reject_row",
+                "title": "Beep when a key is rejected",
+                "subtitle": ""
+              },
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "Acceptance Delay",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "bounce_keys_beep_reject_row",
+                "title": "Beep when a key is rejected",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-ua-zoom-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "desktop_zoom_row",
+                "title": "_Desktop Zoom",
+                "subtitle": "Magnify the entire screen"
+              }
+            ]
+          },
+          {
+            "title": "Magnifier",
+            "rows": [
+              {
+                "kind": "AdwSpinRow",
+                "id": "magnify_factor_spin_row",
+                "title": "_Magnification Factor",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwComboRow",
+                "id": "magnify_view_row",
+                "title": "M_agnifier View",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "magnify_outside_screen_row",
+                "title": "_Extend Outside Screen Edges",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwComboRow",
+                "id": "zoom_screen_area_row",
+                "title": "_Screen Area",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwComboRow",
+                "id": "zoom_follow_behaviour_row",
+                "title": "_Follow Behavior",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Crosshairs",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "crosshair_overlap_mouse_row",
+                "title": "_Overlap Mouse Cursor",
+                "subtitle": ""
+              },
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "_Thickness",
+                "subtitle": ""
+              },
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "Len_gth",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "",
+                "title": "Colo_r",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "Color Filters",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "color_inverted_row",
+                "title": "_Inverted",
+                "subtitle": "Invert colors in the magnifier region"
+              },
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "_Brightness",
+                "subtitle": ""
+              },
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "Co_ntrast",
+                "subtitle": ""
+              },
+              {
+                "kind": "scale",
+                "id": "",
+                "title": "Co_lor",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "wellbeing": [
+      {
+        "ui": "cc-wellbeing-panel.ui",
+        "groups": [
+          {
+            "title": "Screen Time",
+            "rows": []
+          },
+          {
+            "title": "Screen Limits",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "screen_time_limit_row",
+                "title": "_Screen Time Limit",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "grayscale_row",
+                "title": "_Grayscale",
+                "subtitle": "Black and white screen for screen limits"
+              }
+            ]
+          },
+          {
+            "title": "Break Reminders",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "eyesight_breaks_row",
+                "title": "_Eyesight Reminders",
+                "subtitle": "Reminders to look away from the screen"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "movement_breaks_row",
+                "title": "_Movement Reminders",
+                "subtitle": "Reminders to move around"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "sounds_row",
+                "title": "S_ounds",
+                "subtitle": "Play a sound when a break ends"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "wwan": [
+      {
+        "ui": "cc-wwan-details-dialog.ui",
+        "groups": [
+          {
+            "title": "Modem Status",
+            "rows": []
+          },
+          {
+            "title": "Device Details",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-wwan-device-page.ui",
+        "groups": [
+          {
+            "title": "Network",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "data_enable_row",
+                "title": "_Mobile Data",
+                "subtitle": "Access data using mobile network"
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "data_roaming_row",
+                "title": "_Data Roaming",
+                "subtitle": "Use mobile data when roaming"
+              }
+            ]
+          },
+          {
+            "title": "Advanced",
+            "rows": []
+          }
+        ]
+      }
+    ],
+    "network": [
+      {
+        "ui": "cc-net-proxy-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "enable_proxy_row",
+                "title": "_Network Proxy",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwComboRow",
+                "id": "proxy_type_row",
+                "title": "C_onfiguration",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSpinRow",
+                "id": "",
+                "title": "Port",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSpinRow",
+                "id": "",
+                "title": "Port",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSpinRow",
+                "id": "",
+                "title": "Port",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSpinRow",
+                "id": "",
+                "title": "Port",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "HTTP Proxy",
+            "rows": [
+              {
+                "kind": "AdwSpinRow",
+                "id": "",
+                "title": "Port",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "HTTPS Proxy",
+            "rows": [
+              {
+                "kind": "AdwSpinRow",
+                "id": "",
+                "title": "Port",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "FTP Proxy",
+            "rows": [
+              {
+                "kind": "AdwSpinRow",
+                "id": "",
+                "title": "Port",
+                "subtitle": ""
+              }
+            ]
+          },
+          {
+            "title": "SOCKS Host",
+            "rows": [
+              {
+                "kind": "AdwSpinRow",
+                "id": "",
+                "title": "Port",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-network-panel.ui",
+        "groups": [
+          {
+            "title": "Bluetooth",
+            "rows": []
+          },
+          {
+            "title": "VPN",
+            "rows": []
+          },
+          {
+            "title": "Proxy",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-qr-code-dialog.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "network_name_row",
+                "title": "Network Name",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "network_password_row",
+                "title": "Password",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-wifi-panel.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "rfkill_row",
+                "title": "Airplane Mode",
+                "subtitle": "Disables Wi-Fi, Bluetooth and mobile broadband"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "network-wifi.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "device_enable_row",
+                "title": "Wi-Fi",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "wacom": [
+      {
+        "ui": "cc-wacom-ekr-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwActionRow",
+                "id": "ekr_map_buttons",
+                "title": "Map Buttons",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-wacom-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwSwitchRow",
+                "id": "tablet_mode_row",
+                "title": "_Tablet Mode",
+                "subtitle": "Use absolute positioning for the pen"
+              },
+              {
+                "kind": "AdwActionRow",
+                "id": "tablet_button_location_row",
+                "title": "Button Location",
+                "subtitle": "The location of the physical buttons on the tablet"
+              }
+            ]
+          },
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "AdwComboRow",
+                "id": "tablet_display",
+                "title": "Map to _Monitor",
+                "subtitle": ""
+              },
+              {
+                "kind": "AdwSwitchRow",
+                "id": "tablet_aspect_ratio_row",
+                "title": "_Keep Aspect Ratio",
+                "subtitle": "Only use a portion of the tablet surface to keep monitor aspect ratio"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ui": "cc-wacom-stylus-action-dialog.ui",
+        "groups": [
+          {
+            "title": "Button %d mapping",
+            "rows": []
+          }
+        ]
+      },
+      {
+        "ui": "cc-wacom-stylus-page.ui",
+        "groups": [
+          {
+            "title": "",
+            "rows": [
+              {
+                "kind": "scale",
+                "id": "stylus_tip_pressure",
+                "title": "Tip _Pressure Feel",
+                "subtitle": ""
+              },
+              {
+                "kind": "scale",
+                "id": "stylus_eraser_pressure",
+                "title": "_Eraser Pressure Feel",
+                "subtitle": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
